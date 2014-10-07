@@ -13,3 +13,5 @@ We shall work through the entire process of creating a feature file, creating a 
 
 ### [Setup a project structure](https://github.com/sameeri/cucumberjs-experiments/wiki/Setup-a-project-structure)
 
+### [Working with a feature](https://github.com/sameeri/cucumberjs-experiments/wiki/Working-with-a-feature)
+
