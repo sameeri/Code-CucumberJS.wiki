@@ -49,3 +49,6 @@ Notice that our assertions have arguments being transformed to numbers using par
 
 
 ![Cucumber throwing errors because expectations don't match](https://github.com/sameeri/cucumberjs-experiments/blob/develop/resources/images/the_tests/data%20error%20because%20inputs%20are%20not%20numbers%20but%20strings%20console%20log.PNG)
+
+
+This is a known cucumber-js issue and is addressed [here](https://github.com/cucumber/cucumber-js/issues/45).
