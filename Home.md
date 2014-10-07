@@ -2,6 +2,10 @@
 
 A primer to getting started with cucumber-js. Hopefully this helps us all.
 
+## Quick start
+
+[Getting started with Cucumber-js](https://github.com/sameeri/cucumberjs-experiments/wiki/Process:-Start-to-finish)
+
 ## Cucumber-js
 
 [Cucumber-js on npm](https://www.npmjs.org/package/cucumber)
