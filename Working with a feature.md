@@ -1,4 +1,4 @@
-Let's create a sample feature file.
+Let's create a sample feature file. This feature file has two scenarios.
 
 ![A feature file](https://github.com/sameeri/cucumberjs-experiments/blob/develop/resources/images/getting_started/a_new_feature.PNG)
 
