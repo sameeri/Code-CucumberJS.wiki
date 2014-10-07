@@ -8,5 +8,8 @@ Then What should i do
 
 ***
 
+We shall work through the entire process of creating a feature file, creating a project organization and making sure the feature file is implemented and passes. Go Green!
+
+
 ### [Setup a project structure](https://github.com/sameeri/cucumberjs-experiments/wiki/Setup-a-project-structure)
 
