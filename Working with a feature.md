@@ -6,6 +6,16 @@ When we run cucumber-js, it helps us out to add step definitions.
 
 ![Cucumber helps is build out the step definitions](https://github.com/sameeri/cucumberjs-experiments/blob/develop/resources/images/getting_started/cucumberjs_helping%20out%20with%20steps.PNG)
 
+```gherkin_en
+Feature: Add numbers
+  This is really important to get right
+
+  Scenario: Two ints
+    Given I have entered 5 and 7
+    When I press +
+    Then the answer should be 12
+```
+
 Let's add step definitions.
 
 ![Add the step definitions to a new file](https://github.com/sameeri/cucumberjs-experiments/blob/develop/resources/images/getting_started/add_step_definitions.PNG)
