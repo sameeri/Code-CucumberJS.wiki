@@ -28,6 +28,32 @@ Since we only need cucumber-js, chai and gulp let's just add those dependencies.
 We have files to support our build system. Since we use gulp, we shall have a `gulpfile.js`
 
 ```js
+'use strict';
+var gulp = require('gulp'),
+    child_process = require('child_process');
+
+var options = [ 'node_modules/cucumber/bin/cucumber.js',
+    'features',
+    '-r', 'features/step_definitions',
+    '-f', 'pretty'];
+
+function runSpecifications() {
+    console.log('Now Running cucumber specifications');
+    var cucumber = child_process.spawn('node', options)
+        .on('exit', function() {
+        });
+    cucumber.stdout.on('data', function(d) {
+        console.log(String(d));
+    });
+
+    cucumber.stderr.on('data', function(d) {
+        console.error(String(d));
+    });
+}
+
+gulp.task('bdd-spec', runSpecifications);
+gulp.task('gulp-ci', ['bdd-spec']);
+gulp.task('default', ['bdd-spec']);
 
 ```
 
@@ -35,5 +61,4 @@ Make an `npm install`.
 
 ```sh
 $ npm install
-$ mkdir farts
 ```
