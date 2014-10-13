@@ -35,4 +35,5 @@ Make an `npm install`.
 
 ```sh
 $ npm install
+$ mkdir farts
 ```
