@@ -33,6 +33,6 @@ We have files to support our build system. Since we use gulp, we shall have a `g
 
 Make an `npm install`.
 
-```shell
-npm install
+```sh
+$ npm install
 ```
