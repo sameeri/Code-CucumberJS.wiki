@@ -1,20 +1,26 @@
 Let's create a sample feature file. This feature file has two scenarios.
 
-![A feature file](https://github.com/sameeri/cucumberjs-experiments/blob/develop/resources/images/getting_started/a_new_feature.PNG)
+```gherkin_en
+Feature: Add Numbers
+  As a user of the calculator
+  I want to add 2 numbers
+
+  Scenario: Add 2 small numbers
+    Given A calculator
+    And the calculator is clear
+    When I add 5 and 6
+    Then the result should be 11
+
+  Scenario: Add 2 big numbers
+    Given A calculator
+    And the calculator is clear
+    When I add 56 and 67
+    Then the result should be 123
+```
 
 When we run cucumber-js, it helps us out to add step definitions.
 
 ![Cucumber helps is build out the step definitions](https://github.com/sameeri/cucumberjs-experiments/blob/develop/resources/images/getting_started/cucumberjs_helping%20out%20with%20steps.PNG)
-
-```gherkin_en
-Feature: Add numbers
-  This is really important to get right
-
-  Scenario: Two ints
-    Given I have entered 5 and 7
-    When I press +
-    Then the answer should be 12
-```
 
 Let's add step definitions.
 
