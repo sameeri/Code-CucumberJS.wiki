@@ -1,4 +1,4 @@
-# Welcome to the cucumberjs-experiments wiki!
+# Welcome to the Code-Cucumberjs wiki!
 
 A primer to getting started with cucumber-js. Hopefully this helps us all.
 
