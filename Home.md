@@ -2,18 +2,18 @@
 
 A primer to getting started with cucumber-js. Hopefully this helps us all.
 
-## Quick start
-
-[Getting started with Cucumber-js : Working with a scenario](https://github.com/sameeri/cucumberjs-experiments/wiki/Process:-Start-to-finish)
-
-[Adding a scenario outline](https://github.com/sameeri/cucumberjs-experiments/wiki/Adding-a-scenario-outline)
-
 ## Cucumber-js
 
 [Cucumber-js on npm](https://www.npmjs.org/package/cucumber)
 
 [Cucumber-js on github](https://github.com/cucumber/cucumber-js)
 
+
+## Quick start
+
+[Getting started with Cucumber-js : Working with a scenario](https://github.com/sameeri/cucumberjs-experiments/wiki/Process:-Start-to-finish)
+
+[Adding a scenario outline](https://github.com/sameeri/cucumberjs-experiments/wiki/Adding-a-scenario-outline)
 
 ## Useful resources
 
